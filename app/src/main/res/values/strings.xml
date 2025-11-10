@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">M-Hike</string>
+    <string name="add_hike">Thêm chuyến đi</string>
+    <string name="edit_hike">Sửa chuyến đi</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="search">Tìm kiếm</string>
+    <string-array name="weather_options">
+        <item>Sunny</item>
+        <item>Cloudy</item>
+        <item>Rainy</item>
+        <item>Windy</item>
+    </string-array>
+</resources>

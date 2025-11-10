@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackgroundBorderless">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Nội dung chính -->
+        <TextView
+            android:id="@+id/tvObsText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Observation content..."
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteObs"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintHorizontal_bias="0" />
+
+        <TextView
+            android:id="@+id/tvObsTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="2025-11-04 14:30"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tvObsText"
+            app:layout_constraintTop_toBottomOf="@id/tvObsText"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteObs" />
+
+        <TextView
+            android:id="@+id/tvObsNote"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Some additional note here."
+            android:textColor="#888888"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tvObsText"
+            app:layout_constraintTop_toBottomOf="@id/tvObsTime"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteObs"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Nút xóa -->
+        <ImageButton
+            android:id="@+id/btnDeleteObs"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_delete"
+            android:contentDescription="Delete observation"
+            android:tint="#E53935"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

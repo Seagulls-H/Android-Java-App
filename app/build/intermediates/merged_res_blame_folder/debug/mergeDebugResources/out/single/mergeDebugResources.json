@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\drawable_hike_banner.jpg.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\drawable\\hike_banner.jpg"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\drawable_rounded_banner_bg.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\drawable\\rounded_banner_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_activity_hike_detail.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\activity_hike_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_item_hike.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\item_hike.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_item_observation.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\item_observation.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_activity_add_edit_hike.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\activity_add_edit_hike.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-debug-32:\\layout_activity_search.xml.flat",
+        "source": "C:\\Users\\laptop\\.gradle\\daemon\\9.0-milestone-1\\com.example.mhike.app-main-34:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "com.example.mhike.app-debug-32:/layout_activity_hike_detail.xml.flat",
+        "source": "com.example.mhike.app-main-34:/layout/activity_hike_detail.xml"
+    }
+]
